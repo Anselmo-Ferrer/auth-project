@@ -1,0 +1,9 @@
+{
+  "name": "auth-project",
+  "workspaces": ["frontend", "backend", "shared"],
+  "scripts": {
+    "dev:frontend": "bun run --cwd frontend dev",
+    "dev:backend": "bun run --cwd backend dev",
+    "dev": "bun run dev:frontend & bun run dev:backend"
+  }
+}

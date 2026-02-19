@@ -1,0 +1,15 @@
+# deps
+**/node_modules
+**/.next
+**/dist
+**/.turbo
+
+# env
+**/.env
+**/.env.local
+
+# prisma
+**/prisma/migrations
+
+# bun
+**/bun.lockb
